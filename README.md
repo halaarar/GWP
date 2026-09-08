@@ -3,4 +3,4 @@
 
 
 This repository is for Gs who prompt project 
-created by Lesley & Hala & Adarhs 
+created by Lesley & Hala & Adarsh
